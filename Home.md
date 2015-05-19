@@ -31,7 +31,7 @@ Here's a screenshot of such a diagram (from Modelio):
 ![HR UML diagram](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/overview%20diagram.png)
 
 As you can see, we changed it as to make it a bit more interesting.
-JHipster can generate entities and associations between them (one-to-one, one-to-many, etc.), and in this example we added every type of associations (even the reflexive and the inheritance). JHipster doesn't support inheritance yet, but we decided to include it in the example so as to have a solid base to work with.
+JHipster can generate entities and associations between them (one-to-one, one-to-many, etc.), and in this example we added every type of associations (even the reflexive and the inheritance). JHipster doesn't support inheritance yet (and reflexivity is buggy), but we decided to include it in the example so as to have a solid base to work with.
 
 Once the diagram is exported as a XMI, the database type remains.
 
