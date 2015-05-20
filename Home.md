@@ -13,19 +13,46 @@ Here is a list of the currently supported editors:
   - [Visual Paradigm](http://www.visual-paradigm.com/);
   - and [StarUML](http://staruml.io/).
 
-# How to use it
+# Install
+To install JHipster-uml simply use the command
 
-JHipster-UML is quite easy to use: you just need two things:
-  - The diagram file;
-  - The kind of database your application uses.
+ `npm install -g jhipster-uml`
+
+# How to use it
+JHipster-UML is quite easy to use, you need class diagram exported in XMI and JHipster-UML will interpreted it to create your entities. 
 
 ## The UML file
 
-Each supported editor supports a common standard: XMI (XML Metadata Interchange). JHipster-UML can read this file and extract the relevant data from it.
+The class diagram should modelize the entities of your JHipster application domain, thus you have restrictions, you have to follow the methodology.
 
-Depending on your editor, the XMI can slightly change but remain the same at its core.
+### Entity
+Each entity is represented by a class, its fields are the class attributs. A attribut must have a JHipster supported type overwise it wont work ! To have JHipster supported types like “BigDecimal”, “LocalDate”..., you can create a DateType for it.
+ You can look at the table with all the types supported by JHipster and the validation you can use for each [Here](#Annexe).
 
-Throughout this page, we will use a modified example (from the Oracle HR example available [here](http://docs.oracle.com/cd/B28359_01/server.111/b28328/diagrams.htm#G5482)).
+![Book Entity](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/Book_DataType.jpeg)
+
+Here is an example of a properly created class for JHipster. We have the attributs publicationDate and price set with the types BigDecimal and LocalDate we created as DataType. 
+
+### Relationship
+The relationship between two entities is represented in the class diagram by an aggregation between two classes.
+
+#### One-to-One
+![One-to-One](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/oneToOne.jpeg)
+
+Here, we have a one-to-one relationship between Customer and Address, with Customer as the owner of the relationship.
+
+#### One-to-Many
+![One-to-Many](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/oneToMany.jpeg)
+
+Here, Author has a one-to-many relationship with Book, and Book has a many-to-one relationship with Author.
+
+#### Many-to-Many
+![Many-to-Many](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/manyToMany.jpeg)
+
+Here, we have a one-to-one relationship between Order and Product, with Order as the owner of the relationship.
+
+### A complete exemple
+We use a diagram from the Oracle HR example available [here](http://docs.oracle.com/cd/B28359_01/server.111/b28328/diagrams.htm#G5482).
 
 Here's a screenshot of such a diagram (from Modelio):
 ![HR UML diagram](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/overview%20diagram.png)
@@ -33,27 +60,14 @@ Here's a screenshot of such a diagram (from Modelio):
 As you can see, we changed it as to make it a bit more interesting.
 JHipster can generate entities and associations between them (one-to-one, one-to-many, etc.), and in this example we added every type of associations (even the reflexive and the inheritance). JHipster doesn't support inheritance yet (and reflexivity doesn't quite work yet), but we decided to include it in the example so as to have a solid base to work with.
 
-Once the diagram is exported as a XMI, the database type remains.
 
-## The database type
+## Use JHipster-uml
+Once you have your JHipster application  setup and your class diagram in an UML editor, follow those steps:
+* step 1 - extract your class diagram to a XMI file format (version )
+* step 2 - in your JHipster application root folder, execute the command
 
-When scaffolding your application, a few questions are asked: the name of your app, whether it supports Java 8, etc. The database type is asked in order to determine the types the application will use, and the database where your objects will be stored.
-Right now, three types are proposed:
-  - SQL (MySQL, PostgreSQL, H2);
-  - MongoDB;
-  - Cassandra.
-There are two ways of determining the database type. You can pass it as an argument, or just launch JHipster-UML in you JHipster app and it will figure out the type for you (from the _.yo-rc.json_ file).
-
-JHipster-UML needs this information in order to check that the types and constraints you're using are correct.
-
-It's important to correctly type your attributes during the diagram creation (you'll be notified of your error will be fired otherwise).
-
-A way to use JHipster-UML would be:
-`jhipster-uml <your_file.xmi> {sql | mongodb | cassandra}`.
-
-Or simply: 
-`jhipster-uml <your_file.xmi>`.
-
+ `jhipster-uml <your_file.xmi> (sql | mongodb | cassandra)`
+* step 3 - that's it!
 ## The result
 
 After executing JHipster-UML, the _.jhipster_ folder will be created (if it didn't exist before) and filled with the entities present in the XMI file in the JSON format.
@@ -63,3 +77,6 @@ Next, it's pretty straightforward: just run your app!
 ## Testing JHipster-UML
 
 The tests are available in the test folder and can be run via `npm test`.
+
+# Annexe 
+Here is a table
