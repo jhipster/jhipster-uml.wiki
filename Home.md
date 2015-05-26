@@ -27,7 +27,7 @@ The class diagram should modelize the entities of your JHipster application doma
 
 ### Entity
 Each entity is represented by a class, its fields are the class' attributes. An attribute must have a JHipster supported type, otherwise it wont work. To have JHipster supported types like “BigDecimal”, “LocalDate”..., you can create a _DateType_ for it.
-You shall look at the tables with all the types supported by JHipster and the validation you can use for each [Here](#Annex).
+You can look at the tables with all the types supported by JHipster and the validations you can use for each [here](#annex).
 
 ![Book Entity](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/Book_DataType.jpeg)
 
@@ -83,7 +83,7 @@ Next, it's pretty straightforward: just run your app!
 
 The tests are available in the test folder and can be run via `npm test`.
 
-# Annex
+# <a name="annex"></a>Annex
 
 Here are the type tables from _types.js_):
 
