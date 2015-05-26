@@ -87,14 +87,15 @@ The tests are available in the test folder and can be run via `npm test`.
 
 Here are the type tables from _types.js_):
 
-| SQL | MongoDB | Cassandra |
-|:-----------|:------------|:------------|
-| String | String | String |
-| Integer | Integer | Integer |
-| Long | Long | Long |
-| BigDecimal | BigDecimal | BigDecimal |
-| Boolean | Boolean | Boolean |
-| LocalDate | LocalDate | Date |
-| DateTime | DateTime |  |
-|  |  | UUID |
-|  |  | TimeUUID |
+| SQL | MongoDB | Cassandra | Validations
+|:-----------|:------------|:------------|:------------|
+| String | String | String | _required, minlength, maxlength, pattern_
+| Integer | Integer | Integer | _required, minlength, maxlength_ |
+| Long | Long | Long | _required, minlength, maxlength_ |
+| BigDecimal | BigDecimal | BigDecimal | _required, minlength, maxlength_ |
+| Boolean | Boolean | Boolean |  |
+| LocalDate | LocalDate |  | _required_ |
+|  |  | Date |  |
+| DateTime | DateTime |  | _required_ |
+|  |  | UUID | _required_ |
+|  |  | TimeUUID | _required_ |
