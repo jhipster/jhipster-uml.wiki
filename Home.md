@@ -9,7 +9,7 @@ JHipster-UML is an alternative to the usual Q&A as it offers you the possibility
 Here is a list of the currently supported editors:
   - [Modelio](https://www.modeliosoft.com/) (we recommend it, _except for Mac OS because it behaves pretty unusually_);
   - [UMLDesigner](http://www.umldesigner.org/) and [Papyrus](http://www.eclipse.org/papyrus/) (for Eclipse);
-  - [GenMyModel](https://www.genmymodel.com/);
+  - [GenMyModel](https://www.genmymodel.com/) (May not work with the latest version of JHipster-UML, see issues);
   - [Visual Paradigm](http://www.visual-paradigm.com/) (May not work with the latest versions of VP, see issues);
   - and [StarUML](http://staruml.io/).
 
