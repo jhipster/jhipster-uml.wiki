@@ -10,7 +10,7 @@ Here is a list of the currently supported editors:
   - [Modelio](https://www.modeliosoft.com/) (we recommend it, _except for Mac OS because it behaves pretty unusually_);
   - [UMLDesigner](http://www.umldesigner.org/) and [Papyrus](http://www.eclipse.org/papyrus/) (for Eclipse);
   - [GenMyModel](https://www.genmymodel.com/);
-  - [Visual Paradigm](http://www.visual-paradigm.com/);
+  - [Visual Paradigm](http://www.visual-paradigm.com/) (May not work with the latest versions of VP, see issues);
   - and [StarUML](http://staruml.io/).
 
 # Install
