@@ -9,9 +9,9 @@ JHipster-UML is an alternative to the usual Q&A as it offers you the possibility
 Here is a list of the currently supported editors:
   - [Modelio](https://www.modeliosoft.com/) (we recommend it, _except for Mac OS because it behaves pretty unusually_);
   - [UMLDesigner](http://www.umldesigner.org/) and [Papyrus](http://www.eclipse.org/papyrus/) (for Eclipse);
-  - [GenMyModel](https://www.genmymodel.com/) (May not work with the latest version of JHipster-UML, see issues);
-  - [Visual Paradigm](http://www.visual-paradigm.com/) (May not work with the latest versions of VP, see issues);
-  - and [StarUML](http://staruml.io/).
+  - [GenMyModel](https://www.genmymodel.com/) (not free);
+  - [Visual Paradigm](http://www.visual-paradigm.com/) (not _(really)_ free);
+  - and [StarUML](http://staruml.io/) (not free).
 
 # Install
 To install JHipster-uml simply use the command
@@ -51,19 +51,19 @@ Here, Author has a one-to-many relationship with Book, and Book has a many-to-on
 
 Here, we have a one-to-one relationship between Order and Product, with Order as the owner of the relationship.
 
-### A complete exemple
+### A complete example
 We use a diagram from the Oracle HR example available [here](http://docs.oracle.com/cd/B28359_01/server.111/b28328/diagrams.htm#G5482).
 
 Here's a screenshot of such a diagram (from Modelio):
 ![HR UML diagram](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/overview%20diagram.png)
 
 As you can see, we changed it as to make it a bit more interesting.
-JHipster can generate entities and associations between them (one-to-one, one-to-many, etc.), and in this example we added every type of associations (even the reflexive and the inheritance). JHipster doesn't support inheritance yet (but reflexivity does, and is supported by JHipster), but we decided to include it in the example so as to have a solid base to work with.
+JHipster can generate entities and associations between them (one-to-one, one-to-many, etc.), and in this example we added every type of association (even the reflexive and the inheritance). JHipster doesn't support inheritance yet (but reflexivity is supported by JHipster, with a warning), but we decided to include it in the example so as to have a solid base to work with.
 
 
 ## Use JHipster-uml
 Once you have your JHipster application setup and your class diagram in a UML editor, follow those steps:
-* step 1 - extract your class diagram to a XMI file format (version)
+* step 1 - extract your class diagram to a XMI file format
 * step 2 - in your JHipster application root folder, execute the command
 
  `jhipster-uml <your_file.xmi> (sql | mongodb | cassandra)`
@@ -76,12 +76,24 @@ Note that you don't need to supply the database type (sql, mongodb, or cassandra
 
 After executing JHipster-UML, the _.jhipster_ folder will be created (if it didn't exist before) and filled with the entities present in the XMI file in the JSON format.
 
+Please note that one entity may, at least, not be generated: the User entity. It is actually scaffolded by JHipster when creating a new app (and a warning message is displayed by JHipster-UML).
+
 Next, it's pretty straightforward: just run your app!
 
 
 # Testing JHipster-UML
 
 The tests are available in the test folder and can be run via `npm test`.
+We use Mocha for testing (along with should, chai, and other niceties).
+
+
+# Issues and enhancements
+
+Because our tool isn't perfect (_yet_), you may notice some irregularities. Github provides an issue tracker so that everyone can post about an issue.
+We follow the same guidelines as JHipster, with a few additions:
+- Bugs found internally (by the JHipster-UML team) will not be posted in the issue tracker, except for bugs regarding the supported UML editors.
+- The same goes for enhancements.
+
 
 # <a name="annex"></a>Annex
 
