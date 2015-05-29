@@ -83,7 +83,7 @@ Next, it's pretty straightforward: just run your app!
 # Testing JHipster-UML
 
 The tests are available in the test folder and can be run via `npm test`.
-We use Mocha for testing (along with should, chai, and other niceties).
+We use Mocha for testing (along with expect, chai, and other niceties).
 
 
 # Issues and enhancements
