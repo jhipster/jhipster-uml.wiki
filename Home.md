@@ -10,8 +10,7 @@ Here is a list of the currently supported editors:
   - [Modelio](https://www.modeliosoft.com/) (we recommend it, _except for Mac OS because it behaves pretty unusually_);
   - [UMLDesigner](http://www.umldesigner.org/) and [Papyrus](http://www.eclipse.org/papyrus/) (for Eclipse);
   - [GenMyModel](https://www.genmymodel.com/) (not free);
-  - [Visual Paradigm](http://www.visual-paradigm.com/) (not _(really)_ free);
-  - and [StarUML](http://staruml.io/) (not free).
+  - and [Visual Paradigm](http://www.visual-paradigm.com/) (not _(really)_ free).
 
 # Install
 To install JHipster-uml simply use the command
