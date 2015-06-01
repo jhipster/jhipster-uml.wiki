@@ -6,11 +6,11 @@ _Note: this project may not ready for production yet, and the information in thi
 
 JHipster-UML is an alternative to the usual Q&A as it offers you the possibility to use a UML editor to create a diagram that will be parsed by JHipster-UML.
 
-Here is a list of the currently supported editors:
-  - [Modelio](https://www.modeliosoft.com/) (we recommend it, _except for Mac OS because it behaves pretty unusually_);
-  - [UMLDesigner](http://www.umldesigner.org/) and [Papyrus](http://www.eclipse.org/papyrus/) (for Eclipse);
+Here is a list of the editors we want to support:
+  - [Modelio](https://www.modeliosoft.com/);
+  - [UMLDesigner](http://www.umldesigner.org/);
   - [GenMyModel](https://www.genmymodel.com/) (not free);
-  - and [Visual Paradigm](http://www.visual-paradigm.com/) (not _(really)_ free).
+
 
 # Install
 To install JHipster-uml simply use the command
