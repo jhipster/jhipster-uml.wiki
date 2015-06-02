@@ -48,7 +48,7 @@ Here, Author has a one-to-many relationship with Book, and Book has a many-to-on
 #### Many-to-Many
 ![Many-to-Many](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/manyToMany.jpeg)
 
-Here, we have a one-to-one relationship between Order and Product, with Order as the owner of the relationship.
+Here, we have a many-to-many relationship between Order and Product, with Order as the owner of the relationship.
 
 ### A complete example
 We use a diagram from the Oracle HR example available [here](http://docs.oracle.com/cd/B28359_01/server.111/b28328/diagrams.htm#G5482).
