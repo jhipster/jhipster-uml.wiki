@@ -152,8 +152,11 @@ The reason GenMyModel won't be treated is because of its limited free plan (whic
 
 ## <a name="modelioexample"></a>Modelio
 
+**Note for Mac users: Modelio is behaving weirdly on Mac (the GUI), it may be caused by the graphics and window manager on Mac, as it has not been diagnosed on Linux Ubuntu. It works, but the interaction may not be pleasant.**
+
 Modelio can be downloaded for free [here](https://www.modelio.org/). Make sure you have Java 8 if you're downloading any of the 3.3+ versions (it won't work otherwise).
 Once launched, create a project and you'll be seeing this view:
+
 ![Empty Modelio project](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/modelio_1.png)
 
 Notice the left panel entitled 'Class Model'. You only need the 'Class', 'Attributes', 'Aggregation', 'Composition' and 'Data Type' objects.
@@ -195,6 +198,30 @@ Check the Model perspective, once you locate your project, get down one level an
 
 ## <a name="umldesignerexample"></a>UML Designer
 
+UML Designer can be downloaded [here](http://www.umldesigner.org/).
+It works the same way as Eclipse.
+To create an empty project, just click on File -> New -> Modeling Project. Enter the name, and validate.
+If no file.uml is created, right-click on your project, and New -> Other -> UML Designer -> UML Model, and enter any name you want.
+
+You'll then be presented by a view like this one:
+
+![UML Designer, dashboard]()
+
+Double-click on 'Class diagram' under 'Design' category.
+You can now see on the right the 'Palette'. You only need these objects: 'Class', 'PrimitiveType', 'DataType' (both under 'Enumeration'), 'Composition' and 'Aggregation' (both under 'Association').
+
+As mentioned with Modelio, our parser system doesn't care if you use an aggregation or a composition. You can use whatever you want. 
+
+With UML Designer, you can create custom types by either using a DataType or a PrimitiveType (the parser recognizes both).
+
+Here is an example using this editor:
+
+![Employee and Job with UML Designer]()
+
+To create attributes, just double-click on the class, and add your attribute. You can import types by right-clicking somewhere on the diagram (in the white-space), then import Primitive Types, then select UML and Java.
+This will spare you the _chore_ of creating types manually (with DataTypes or PrimitiveTypes).
+
+One of the nice things UML Designer provides is that you don't need to export to XMI, just go to your workspace, and you'll see that the saved project is already in the right format, so that's pretty cool.
 
 
 # <a name="testing"></a>Testing JHipster-UML
