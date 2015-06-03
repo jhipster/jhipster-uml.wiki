@@ -38,6 +38,17 @@ Here's what's covered in this page:
 
 6. [Contributing: issues and enhancements](#contributing)
 
+  6.1. [Parser modifications](#parsermodifications)
+
+  &nbsp;&nbsp;&nbsp;&nbsp;6.1.1. [Adding a parser](#adding-a-parser)
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.1. [Parser implementation](#parserimplementation)
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.2. [Editor detection](#editordetection)
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.3. [Testing](#editortesting)
+
+
 7. [Annexes](#annex)
 
 ***
@@ -145,6 +156,67 @@ Because our tool isn't perfect (_yet_), you may notice some irregularities. Gith
 We follow the same guidelines as JHipster, with a few additions:
 - Bugs found internally (by the JHipster-UML team) will not be posted in the issue tracker, except for bugs regarding the supported UML editors.
 - The same goes for enhancements.
+
+## <a name="parsermodifications"></a>Parser modifications
+
+The 1.0.0 release will bring a new parser system making any change (parser creation, update, deletion) ultra-easy.
+
+### <a name="adding-a-parser"></a>Adding a parser
+
+#### <a name="parserimplementation"></a>Parser implementation
+
+Adding a parser is quite easy. If your a Java dev, you're probably quite familiar with OOP principles (we hope so anyway). When developing Jhipster-UML, we thought of its architecture as we'd _normally_ do in Java.
+
+You just have to "extend" our abstract parser ([AbstractParser](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L159)), or implement our interface ([Parser](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L9)) to add your concrete implementation of a parser.
+
+You should notice that some methods of the Parser interface throw an _UnimplementedOperationException_. This idea is obviously taken from Java, and you can implement this methods in your concrete parser.
+
+Just like in Java, you can override any method you want, and create your own. You're not limited (except if you want to overload).
+
+The AbstractParser class provides some fields, a default constructor and some methods so that you don't have to create or implement them later.
+
+Obviously, you _should_ implement each of these methods (or override the [#parse](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L11) or [#findElements](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L23) methods).
+
+The getters are not mandatory, but serve as a way of getting some important fields and provide a way to modify them before sending those fields. 
+
+#### <a name="editordetection"></a>Editor detection
+
+When you're done creating your shiny new parser, you should add it to the "list" of available editors:
+
+- Require it first just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L3);
+
+- Make it available just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L6);
+
+- Add it to the list just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L10).
+
+However, a few guidelines must be respected:
+
+- Your parser's name must be <editor_parser>;
+
+- The editor's JS file must not be upper-cased, and must not contain any whitespace, (Modelio -> `modelio_parser.js`, UML Designer -> `umldesigner_parser.js`);
+
+- The editor's class name must be capitalized (Modelio -> `ModelioParser`, UML Designer -> `UMLDesignerParser`).
+
+You also must add your editor to the EditorDetector, so that the XMI's editor can be detected.
+See [this example](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editor_detector.js#L15) to know more about it.
+
+#### <a name="editortesting"></a> Testing
+
+Finally, the next thing you'll need to do before committing your super parser is testing it.
+Because we believe in testing, but really like good testing (with BDD), our tests are done with Mocha and chai. If you don't know what it's all about yet, we recommend you visit the [ChaiJS](http://chaijs.com/) page, and see [one](https://github.com/jhipster/jhipster-uml/blob/parserchange/test/modelio_parser_test.js) of our test file to get acquainted with it.
+
+You should probably wonder what form of testing you should use. The answer is pretty simple: it's up to you! Whether it's [should](http://chaijs.com/guide/styles/#should), or [expect](http://chaijs.com/guide/styles/#expect) (à la RSpec), we don't enforce any special rule here.
+
+We just want you to test everything that is 'test-worthy':
+- The interface's methods (the _public_ methods);
+
+- You're not obliged to test the other methods (_private_ ones, because they are supposed to be safe and ever-changing in the long term), but as visibility is not implemented in JS (to our knowledge), you may want to test them (it's up to you).
+
+The general guidelines for names and files:
+
+- Your test file's name should respect the same rules as previously mentioned. For instance, if your parser's name is "Modelio", then your test file should be `modelio_parser_test.js`.
+
+- The same goes for XMI files used for testing. If our parser's name is UMLDesigner, one of our test XMI file's name can be `umldesigner_parser_problem_test.[...]` (the file extension is not static).
 
 
 # <a name="annex"></a>Annex
