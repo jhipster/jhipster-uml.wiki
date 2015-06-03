@@ -68,12 +68,15 @@ To install JHipster-uml simply use the command
 
  `npm install -g jhipster-uml`
 
+
 # <a name="howtouse"></a>How to use it
 JHipster-UML is quite easy to use, you need a class diagram exported in XMI and JHipster-UML will parse it to create your entities. 
+
 
 ## <a name="umlfile"></a>The UML file
 
 The class diagram should modelize the entities of your JHipster application domain, thus you have restrictions, you have to follow the methodology.
+
 
 ### <a name="entities"></a>Entities
 Each entity is represented by a class, its fields are the class' attributes. An attribute must have a JHipster supported type, otherwise it wont work. To have JHipster supported types like “BigDecimal”, “LocalDate”..., you can create a _DateType_ for it.
@@ -83,23 +86,28 @@ You can look at the tables with all the types supported by JHipster and the vali
 
 Here is an example of a properly created class for JHipster. We have the attributes _publicationDate_ and price set with the types _BigDecimal_ and _LocalDate_ we created as _DataType._ 
 
+
 ### <a name="relationships"></a>Relationships
 The relationship between two entities is represented in the class diagram by an aggregation between two classes.
+
 
 #### <a name="onetoone"></a>One-to-One
 ![One-to-One](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/oneToOne.jpeg)
 
 Here, we have a one-to-one relationship between Customer and Address, with Customer as the owner of the relationship.
 
+
 #### <a name="onetomany"></a>One-to-Many
 ![One-to-Many](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/oneToMany.jpeg)
 
 Here, Author has a one-to-many relationship with Book, and Book has a many-to-one relationship with Author.
 
+
 #### <a name="manytomany"></a>Many-to-Many
 ![Many-to-Many](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/manyToMany.jpeg)
 
 Here, we have a many-to-many relationship between Order and Product, with Order as the owner of the relationship.
+
 
 ### <a name="completeexample"></a>A complete example
 We use a diagram from the Oracle HR example available [here](http://docs.oracle.com/cd/B28359_01/server.111/b28328/diagrams.htm#G5482).
@@ -112,6 +120,7 @@ JHipster can generate entities and associations between them (one-to-one, one-to
 
 
 ## <a name="usejuml"></a>Use JHipster-uml
+
 Once you have your JHipster application setup and your class diagram in a UML editor, follow those steps:
 * step 1 - export your class diagram to the XMI file format
 * step 2 - in your JHipster application root folder, execute the command
@@ -130,14 +139,57 @@ Please note that one entity may, at least, not be generated: the User entity. It
 
 Next, it's pretty straightforward: just run your app!
 
+
 # <a name="examples"></a>Examples
 
-Each editor, except GenMyModel, will be discussed here, so as to get a good XMI file.
+Each editor, except GenMyModel, will be discussed here, so that you know how to get a good XMI file.
 The reason GenMyModel won't be treated is because of its limited free plan (which limits to 20 the number of objects a model can have), apart from that it's almost the same as UML Designer.
+
+**Note 1: In every editor: bi-directionality is not allowed, partly because it can lead to wrong diagrams, and partly because JHipster perfectly manages bi-directionality.**
+
+**Note 2: JHipster-UML can detect faulty XMI files, it will display the first error it finds, and exists right away (fail-fast behavior).**
 
 
 ## <a name="modelioexample"></a>Modelio
 
+Modelio can be downloaded for free [here](https://www.modelio.org/). Make sure you have Java 8 if you're downloading any of 3.3+ versions (it won't work otherwise).
+Once launched, create a project and you'll be seeing this view:
+![Empty Modelio project]()
+
+Notice the left panel entitled 'Class Model'. You only need the 'Class', 'Attributes', 'Aggregation', 'Composition' and 'Data Type' objects.
+You can already guess why you need the first 2. The 'Aggregation' object is used to defined aggregations: 
+B is aggregated to A means that A has 0, 1 or more (n) instances of B. A doesn't create (and destroy) B instances.
+Composition means that if A is composed of B (0, 1, or n instances), then it creates, manages and destroys B instances.
+
+You can use either of them, the parser will just see the two as associations anyway.
+
+In both situations, cardinalities and association names are important.
+
+
+Finally, 'Data Types' objects enables you to create custom types (types that are not proposed by Modelio), like `BigDecimal`, or `LocalDate`.
+
+In this example, we'll explain how to connect two classes:
+![Modelio composition example]()
+
+As you can see, employee has a job (but also can have no job at all). The parser will notice a few things:
+
+- Two classes (Employee and Job);
+
+- Two fields (email and title), their type, which class they belong (each class contains its fields). Their visibility is not taken into account;
+
+- The association linking them and the **direction** of the association (it matters!);
+
+- The cardinalities (1 and 0..1) mean that an employee can have a job (0 or 1), and a job isn't shared by two employees (only one, for this example's sake);
+
+- There is one **injected field**: job, in employee.
+
+This association is called a one-to-one. Go back a few sections to see the other types of associations. 
+
+Finally, once your diagram is finished, you just have to export it. 
+
+![Export to XMI Modelio]()
+
+Check the Model perspective, once you locate your project, get down one level and right click the last element (you lower-cased project's name), XMI, Export XMI. A window should pop up, select the output path, select the compatibility to OMG UML2.4.1, leave the extension to XMI and you're ready to go.
 
 
 ## <a name="umldesignerexample"></a>UML Designer
@@ -157,9 +209,11 @@ We follow the same guidelines as JHipster, with a few additions:
 - Bugs found internally (by the JHipster-UML team) will not be posted in the issue tracker, except for bugs regarding the supported UML editors.
 - The same goes for enhancements.
 
+
 ## <a name="parsermodifications"></a>Parser modifications
 
 The 1.0.0 release will bring a new parser system making any change (parser creation, update, deletion) ultra-easy.
+
 
 ### <a name="adding-a-parser"></a>Adding a parser
 
@@ -178,6 +232,7 @@ The AbstractParser class provides some fields, a default constructor and some me
 Obviously, you _should_ implement each of these methods (or override the [#parse](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L11) or [#findElements](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L23) methods).
 
 The getters are not mandatory, but serve as a way of getting some important fields and provide a way to modify them before sending those fields. 
+
 
 #### <a name="editordetection"></a>Editor detection
 
@@ -199,6 +254,7 @@ However, a few guidelines must be respected:
 
 You also must add your editor to the EditorDetector, so that the XMI's editor can be detected.
 See [this example](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editor_detector.js#L15) to know more about it.
+
 
 #### <a name="editortesting"></a> Testing
 
