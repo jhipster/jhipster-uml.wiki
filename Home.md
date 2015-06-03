@@ -208,7 +208,7 @@ It works the same way as Eclipse.
 To create an empty project, just click on File -> New -> Modeling Project. Enter the name, and validate.
 If no file.uml is created, right-click on your project, and New -> Other -> UML Designer -> UML Model, and enter any name you want.
 
-You'll then be presented by a view like this one:
+You'll then be presented by a view [here](http://www.umldesigner.org/).like this one:
 
 ![UML Designer, dashboard](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/umldesigner_1.png)
 
@@ -229,6 +229,13 @@ This will spare you the _chore_ of creating types manually (with DataTypes or Pr
 Unfortunately, UML Designer doesn't support constraints yet. A workaround is being studied.
 
 One of the nice things UML Designer provides is that you don't need to export to XMI, just go to your workspace, and you'll see that the saved project is already in the right format, so that's pretty cool.
+
+## <a name="genmymodelexample"></a>GenMyModel 
+GenMyModel is a in-browser UML editor that can be found [here](https://dashboard.genmymodel.com/). You can use it for free but with restrictions, but we hope that this editor will enable users to try JHipster-UML without the constraint of downloading a application. After signing up go in Projects ->  New Projects, give a it name, in Model Type choose UML, in default diagram choose Class Diagram and then click on Create project.
+Then this screen will be displayed:
+
+
+
 
 
 # <a name="testing"></a>Testing JHipster-UML
