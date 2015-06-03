@@ -256,6 +256,8 @@ You just have to "extend" our abstract parser ([AbstractParser](https://github.c
 
 You should notice that some methods of the Parser interface throw an _UnimplementedOperationException_. This idea is obviously taken from Java, and you can implement this methods in your concrete parser.
 
+Some methods don't throw any exception, but only call other methods. If you're familiar with Java 8, we just copied its awesome default methods, and did the same (so that you don't manually implement them).
+
 Just like in Java, you can override any method you want, and create your own. You're not limited (except if you want to overload).
 
 The AbstractParser class provides some fields, a default constructor and some methods so that you don't have to create or implement them later.
