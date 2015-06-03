@@ -192,6 +192,8 @@ As you can see, employee has a job (but also can have no job at all). The parser
 
 This association is called a one-to-one. Go back a few sections to see the other types of associations. 
 
+Modelio supports constraints. Double-click on a field, go to the 'Notes and constraints' tab, the first icon should then be 'Add a constraint', then select 'Constraint', double-click on the constraint, and give it a name (it should be one of the JHipster constraints). For the constraint value, enter it the 'Body' field.
+
 Finally, once your diagram is finished, you just have to export it. 
 
 ![Export to XMI Modelio](https://github.com/jhipster/jhipster-uml/blob/parserchange/_wiki_images_/modelio_3.png)
@@ -223,6 +225,8 @@ Here is an example using this editor:
 
 To create attributes, just double-click on the class, and add your attribute. You can import types by right-clicking somewhere on the diagram (in the white-space), then import Primitive Types, then select UML and Java.
 This will spare you the _chore_ of creating types manually (with DataTypes or PrimitiveTypes).
+
+Unfortunately, UML Designer doesn't support constraints yet. A workaround is being studied.
 
 One of the nice things UML Designer provides is that you don't need to export to XMI, just go to your workspace, and you'll see that the saved project is already in the right format, so that's pretty cool.
 
