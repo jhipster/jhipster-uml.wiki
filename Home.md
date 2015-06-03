@@ -221,7 +221,7 @@ The general guidelines for names and files:
 
 # <a name="annexes"></a>Annexes
 
-Here are the type tables from _types.js_):
+Here is the type table (from _types.js_):
 
 | SQL | MongoDB | Cassandra | Validations
 |:-----------|:------------|:------------|:------------|
