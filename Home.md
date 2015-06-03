@@ -49,7 +49,7 @@ Here's what's covered in this page:
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.3. [Testing](#editortesting)
 
 
-7. [Annexes](#annex)
+7. [Annexes](#annexes)
 
 ***
 
@@ -77,7 +77,7 @@ The class diagram should modelize the entities of your JHipster application doma
 
 ### <a name="entities"></a>Entities
 Each entity is represented by a class, its fields are the class' attributes. An attribute must have a JHipster supported type, otherwise it wont work. To have JHipster supported types like “BigDecimal”, “LocalDate”..., you can create a _DateType_ for it.
-You can look at the tables with all the types supported by JHipster and the validations you can use for each [here](#annex).
+You can look at the tables with all the types supported by JHipster and the validations you can use for each [here](#annexes).
 
 ![Book Entity](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/Book_DataType.jpeg)
 
@@ -219,7 +219,7 @@ The general guidelines for names and files:
 - The same goes for XMI files used for testing. If your parser's name is UMLDesigner, then one of your test XMI file's name can be `umldesigner_parser_problem_test.[...]` (the file extension is not static).
 
 
-# <a name="annex"></a>Annex
+# <a name="annexes"></a>Annexes
 
 Here are the type tables from _types.js_):
 
