@@ -152,9 +152,9 @@ The reason GenMyModel won't be treated is because of its limited free plan (whic
 
 ## <a name="modelioexample"></a>Modelio
 
-Modelio can be downloaded for free [here](https://www.modelio.org/). Make sure you have Java 8 if you're downloading any of 3.3+ versions (it won't work otherwise).
+Modelio can be downloaded for free [here](https://www.modelio.org/). Make sure you have Java 8 if you're downloading any of the 3.3+ versions (it won't work otherwise).
 Once launched, create a project and you'll be seeing this view:
-![Empty Modelio project]()
+![Empty Modelio project](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/modelio_1.png)
 
 Notice the left panel entitled 'Class Model'. You only need the 'Class', 'Attributes', 'Aggregation', 'Composition' and 'Data Type' objects.
 You can already guess why you need the first 2. The 'Aggregation' object is used to defined aggregations: 
@@ -169,7 +169,8 @@ In both situations, cardinalities and association names are important.
 Finally, 'Data Types' objects enables you to create custom types (types that are not proposed by Modelio), like `BigDecimal`, or `LocalDate`.
 
 In this example, we'll explain how to connect two classes:
-![Modelio composition example]()
+
+![Modelio composition example](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/modelio_2.png)
 
 As you can see, employee has a job (but also can have no job at all). The parser will notice a few things:
 
@@ -187,7 +188,7 @@ This association is called a one-to-one. Go back a few sections to see the other
 
 Finally, once your diagram is finished, you just have to export it. 
 
-![Export to XMI Modelio]()
+![Export to XMI Modelio](https://github.com/jhipster/jhipster-uml/blob/parserchange/_wiki_images_/modelio_3.png)
 
 Check the Model perspective, once you locate your project, get down one level and right click the last element (you lower-cased project's name), XMI, Export XMI. A window should pop up, select the output path, select the compatibility to OMG UML2.4.1, leave the extension to XMI and you're ready to go.
 
