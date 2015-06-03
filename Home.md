@@ -216,7 +216,7 @@ The general guidelines for names and files:
 
 - Your test file's name should respect the same rules as previously mentioned. For instance, if your parser's name is "Modelio", then your test file should be `modelio_parser_test.js`.
 
-- The same goes for XMI files used for testing. If our parser's name is UMLDesigner, one of our test XMI file's name can be `umldesigner_parser_problem_test.[...]` (the file extension is not static).
+- The same goes for XMI files used for testing. If your parser's name is UMLDesigner, then one of your test XMI file's name can be `umldesigner_parser_problem_test.[...]` (the file extension is not static).
 
 
 # <a name="annex"></a>Annex
