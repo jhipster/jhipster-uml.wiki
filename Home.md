@@ -48,6 +48,9 @@ Here's what's covered in this page:
 
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.3. [Testing](#editortesting)
 
+  &nbsp;&nbsp;&nbsp;&nbsp;6.1.2. [Modifying a parser](#modifying-a-parser)
+
+  &nbsp;&nbsp;&nbsp;&nbsp;6.1.3. [Deleting a parser](#deleting-a-parser)
 
 7. [Annexes](#annexes)
 
