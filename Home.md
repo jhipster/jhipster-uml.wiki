@@ -205,7 +205,7 @@ If no file.uml is created, right-click on your project, and New -> Other -> UML 
 
 You'll then be presented by a view like this one:
 
-![UML Designer, dashboard]()
+![UML Designer, dashboard](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/umldesigner_1.png)
 
 Double-click on 'Class diagram' under 'Design' category.
 You can now see on the right the 'Palette'. You only need these objects: 'Class', 'PrimitiveType', 'DataType' (both under 'Enumeration'), 'Composition' and 'Aggregation' (both under 'Association').
@@ -216,7 +216,7 @@ With UML Designer, you can create custom types by either using a DataType or a P
 
 Here is an example using this editor:
 
-![Employee and Job with UML Designer]()
+![Employee and Job with UML Designer](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/umldesigner_2.png)
 
 To create attributes, just double-click on the class, and add your attribute. You can import types by right-clicking somewhere on the diagram (in the white-space), then import Primitive Types, then select UML and Java.
 This will spare you the _chore_ of creating types manually (with DataTypes or PrimitiveTypes).
