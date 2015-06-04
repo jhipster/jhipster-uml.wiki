@@ -174,7 +174,7 @@ The reason GenMyModel won't be treated is because of its limited free plan (whic
 Modelio can be downloaded for free [here](https://www.modelio.org/). Make sure you have Java 8 if you're downloading any of the 3.3+ versions (it won't work otherwise).
 Once launched, create a project and you'll be seeing this view:
 
-![Empty Modelio project](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/modelio_1.png)
+![Empty Modelio project](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/modelio_1.png)
 
 Notice the left panel entitled 'Class Model'. You only need the 'Class', 'Attributes', 'Aggregation', 'Composition' and 'Data Type' objects.
 You can already guess why you need the first 2. The 'Aggregation' object is used to defined aggregations: 
@@ -190,7 +190,7 @@ Finally, 'Data Types' objects enables you to create custom types (types that are
 
 In this example, we'll explain how to connect two classes:
 
-![Modelio composition example](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/modelio_2.png)
+![Modelio composition example](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/modelio_2.png)
 
 As you can see, employee has a job (but also can have no job at all). The parser will notice a few things:
 
@@ -210,7 +210,7 @@ Modelio supports constraints. Double-click on a field, go to the 'Notes and cons
 
 Finally, once your diagram is finished, you just have to export it. 
 
-![Export to XMI Modelio](https://github.com/jhipster/jhipster-uml/blob/parserchange/_wiki_images_/modelio_3.png)
+![Export to XMI Modelio](https://github.com/jhipster/jhipster-uml/blob/master/_wiki_images_/modelio_3.png)
 
 Check the Model perspective, once you locate your project, get down one level and right click the last element (you lower-cased project's name), XMI, Export XMI. A window should pop up, select the output path, select the compatibility to OMG UML2.4.1, leave the extension to XMI and you're ready to go.
 
@@ -224,7 +224,7 @@ If no file.uml is created, right-click on your project, and New -> Other -> UML 
 
 You'll then be presented by a view [here](http://www.umldesigner.org/).like this one:
 
-![UML Designer, dashboard](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/umldesigner_1.png)
+![UML Designer, dashboard](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/umldesigner_1.png)
 
 Double-click on 'Class diagram' under 'Design' category.
 You can now see on the right the 'Palette'. You only need these objects: 'Class', 'PrimitiveType', 'DataType' (both under 'Enumeration'), 'Composition' and 'Aggregation' (both under 'Association').
@@ -235,7 +235,7 @@ With UML Designer, you can create custom types by either using a DataType or a P
 
 Here is an example using this editor:
 
-![Employee and Job with UML Designer](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/umldesigner_2.png)
+![Employee and Job with UML Designer](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/umldesigner_2.png)
 
 To create attributes, just double-click on the class, and add your attribute. You can import types by right-clicking somewhere on the diagram (in the white-space), then import Primitive Types, then select UML and Java.
 This will spare you the _chore_ of creating types manually (with DataTypes or PrimitiveTypes).
@@ -250,13 +250,13 @@ GenMyModel is an in-browser UML editor that can be found [here](https://dashboar
 After signing up go in Projects ->  New Projects, give a it name, in Model Type choose UML, in default diagram choose Class Diagram and then click on Create project.
 Then this screen will be displayed:
 
-![GenMyModel dashbord](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/wikiDiagram.png)
+![GenMyModel dashbord](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/wikiDiagram.png)
 
 On the panel on the left of the grid, is all the elements possible to make a diagram. We will need only the elements 'Class', 'DataType', 'Attribute', 'Aggregation' 'Composition'. You can use either 'Aggregation' or 'Composition', the parser will only see the association between two classes and its cardinality.
 
 Here is an example how to create two entities with a one-to-many relationship between them and the declaration of the JHipster types through 'DataType':
 
-![GenMyModel diagram](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/wikiRelation.png)
+![GenMyModel diagram](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/wikiRelation.png)
 
 The parser will notice a few things:
 - Two classes, 'Author' and 'Book'.
@@ -289,7 +289,7 @@ We follow the same guidelines as JHipster, with a few additions:
 
 ## <a name="parsermodifications"></a>Parser modifications
 
-The 1.0.0 release will bring a new parser system making any change (parser creation, update, deletion) ultra-easy.
+The 1.0.0 release brings a new parser system making any change (parser creation, update, deletion) ultra-easy.
 
 
 ### <a name="adding-a-parser"></a>Adding a parser
@@ -298,7 +298,7 @@ The 1.0.0 release will bring a new parser system making any change (parser creat
 
 Adding a parser is quite easy. If your a Java dev, you're probably quite familiar with OOP principles (we hope so anyway). When developing JHipster-UML, we thought of its architecture as we'd _normally_ do in Java.
 
-You just have to "extend" our abstract parser ([AbstractParser](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L159)), or implement our interface ([Parser](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L9)) to add your concrete implementation of a parser.
+You just have to "extend" our abstract parser ([AbstractParser](https://github.com/jhipster/jhipster-uml/blob/master/editors/parser.js#L159)), or implement our interface ([Parser](https://github.com/jhipster/jhipster-uml/blob/master/editors/parser.js#L9)) to add your concrete implementation of a parser.
 
 You should notice that some methods of the Parser interface throw an _UnimplementedOperationException_. This idea is obviously taken from Java, and you can implement this methods in your concrete parser.
 
@@ -308,7 +308,7 @@ Just like in Java, you can override any method you want, and create your own. Yo
 
 The AbstractParser class provides some fields, a default constructor and some methods so that you don't have to create or implement them later.
 
-Obviously, you _should_ implement each of these methods (or override the [#parse](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L11) or [#findElements](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L23) methods).
+Obviously, you _should_ implement each of these methods (or override the [#parse](https://github.com/jhipster/jhipster-uml/blob/master/editors/parser.js#L11) or [#findElements](https://github.com/jhipster/jhipster-uml/blob/master/editors/parser.js#L23) methods).
 
 The getters are not mandatory, but serve as a way of getting some important fields and provide a way to modify them before sending those fields. 
 
@@ -317,11 +317,11 @@ The getters are not mandatory, but serve as a way of getting some important fiel
 
 When you're done creating your shiny new parser, you should add it to the "list" of available editors:
 
-- Require it first just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L3);
+- Require it first just like [here](https://github.com/jhipster/jhipster-uml/blob/master/editors/editors.js#L3);
 
-- Make it available just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L7);
+- Make it available just like [here](https://github.com/jhipster/jhipster-uml/blob/master/editors/editors.js#L7);
 
-- Add it to the list just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L11).
+- Add it to the list just like [here](https://github.com/jhipster/jhipster-uml/blob/master/editors/editors.js#L11).
 
 However, a few guidelines must be respected:
 
