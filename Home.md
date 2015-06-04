@@ -261,9 +261,10 @@ The parser will notice a few things:
 - Two injected field 'author' in Book and 'book' in Author.
 - The cardinalities (1 and 0..*) mean that a Book can have one author and an Author can have several books, which correspond to a one-to-many relationship between Author and Book.  
 
+Unfortunately, you can not create custom constraints for attributes to fit the JHipster ones. 
 
-
-
+Once the diagram is done, you can export it to XMI. To do it, simply click on Tool -> Export as UML (XMI)
+ 
 ***
 
 # <a name="testing"></a>Testing JHipster-UML
