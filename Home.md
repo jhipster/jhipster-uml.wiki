@@ -60,7 +60,7 @@ Here's what's covered in this page:
 
 JHipster-UML is an alternative to the usual Q&A as it offers you the possibility to use a UML editor to create a diagram that will be parsed by JHipster-UML.
 
-Here is a list of the editors we want to support:
+Here is a list of the editors we support:
   - [Modelio](https://www.modeliosoft.com/);
   - [UMLDesigner](http://www.umldesigner.org/);
   - [GenMyModel](https://www.genmymodel.com/) (not free);
