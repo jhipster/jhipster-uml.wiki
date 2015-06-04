@@ -361,11 +361,14 @@ Changing a parser (and then committing the change) is pretty straightforward: ju
 
 You can make an XMI file if you need a test to pass (exception throwing, or not, etc.).
 
+Don't forget to modify the [editor detector](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editor_detector.js#L38) if you change any name.
 
 ### <a name="deleting-a-parser"></a>Deleting a parser
 
 Removing a parser is quite an easy thing to do.
 First, remove it from the editors (`editors/editors.js`). Then, from the EditorDetector (`editors/editor_detector.js`). Finally, just remove the parser file and the test.
+
+Don't forget to modify the [editor detector](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editor_detector.js#L38) if you delete any parser
 
 ***
 
