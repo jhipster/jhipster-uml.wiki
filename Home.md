@@ -331,15 +331,15 @@ However, a few guidelines must be respected:
 - The editor's class name must be capitalized (Modelio -> `ModelioParser`, UML Designer -> `UMLDesignerParser`).
 
 You also must add your editor to the EditorDetector, so that the XMI's editor can be detected.
-See [this example](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editor_detector.js#L15) to know more about it.
+See [this example](https://github.com/jhipster/jhipster-uml/blob/master/editors/editor_detector.js#L15) to know more about it.
 
-Whether you can identify the editor (mention of it anywhere in the XMI file) or not, you have to put its "editor" name in the EditorDetector like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editor_detector.js#L38). It will propose the editor as a choice.
+Whether you can identify the editor (mention of it anywhere in the XMI file) or not, you have to put its "editor" name in the EditorDetector like [here](https://github.com/jhipster/jhipster-uml/blob/master/editors/editor_detector.js#L38). It will propose the editor as a choice.
 
 
 #### <a name="editortesting"></a> Testing
 
 Finally, the next thing you'll need to do before committing your super parser is testing it.
-Because we believe in testing, but really like good testing (with BDD), our tests are done with Mocha and chai. If you don't know what it's all about yet, we recommend you visit the [ChaiJS](http://chaijs.com/) page, and see [one](https://github.com/jhipster/jhipster-uml/blob/parserchange/test/modelio_parser_test.js) of our test file to get acquainted with it.
+Because we believe in testing, but really like good testing (with BDD), our tests are done with Mocha and chai. If you don't know what it's all about yet, we recommend you visit the [ChaiJS](http://chaijs.com/) page, and see [one](https://github.com/jhipster/jhipster-uml/blob/master/test/modelio_parser_test.js) of our test file to get acquainted with it.
 
 You should probably wonder what form of testing you should use. The answer is pretty simple: it's up to you! Whether it's [should](http://chaijs.com/guide/styles/#should), or [expect](http://chaijs.com/guide/styles/#expect) (à la RSpec), we don't enforce any special rule here.
 
@@ -361,14 +361,14 @@ Changing a parser (and then committing the change) is pretty straightforward: ju
 
 You can make an XMI file if you need a test to pass (exception throwing, or not, etc.).
 
-Don't forget to modify the [editor detector](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editor_detector.js#L38) if you change any name.
+Don't forget to modify the [editor detector](https://github.com/jhipster/jhipster-uml/blob/master/editors/editor_detector.js#L38) if you change any name.
 
 ### <a name="deleting-a-parser"></a>Deleting a parser
 
 Removing a parser is quite an easy thing to do.
 First, remove it from the editors (`editors/editors.js`). Then, from the EditorDetector (`editors/editor_detector.js`). Finally, just remove the parser file and the test.
 
-Don't forget to modify the [editor detector](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editor_detector.js#L38) if you delete any parser
+Don't forget to modify the [editor detector](https://github.com/jhipster/jhipster-uml/blob/master/editors/editor_detector.js#L38) if you delete any parser
 
 ***
 
