@@ -65,12 +65,20 @@ Here is a list of the editors we want to support:
   - [UMLDesigner](http://www.umldesigner.org/);
   - [GenMyModel](https://www.genmymodel.com/) (not free);
 
+***
 
 # <a name="install"></a>Installation
-To install JHipster-uml simply use the command
+To install JHipster-uml simply use the command:
 
  `npm install -g jhipster-uml`
 
+If you want the 'bleeding edge' version, you can clone our git repo:
+
+  `git clone https://github.com/jhipster/jhipster-uml.git` for HTTPS
+  `git clone git@github.com:jhipster/jhipster-uml.git` for SSH
+  `git clone https://github.com/jhipster/jhipster-uml` for SVN
+
+***
 
 # <a name="howtouse"></a>How to use it
 JHipster-UML is quite easy to use, you need a class diagram exported in XMI and JHipster-UML will parse it to create your entities. 
@@ -142,6 +150,7 @@ Please note that one entity may, at least, not be generated: the User entity. It
 
 Next, it's pretty straightforward: just run your app!
 
+***
 
 # <a name="examples"></a>Examples
 
@@ -235,14 +244,14 @@ GenMyModel is a in-browser UML editor that can be found [here](https://dashboard
 Then this screen will be displayed:
 
 
-
-
+***
 
 # <a name="testing"></a>Testing JHipster-UML
 
 The tests are available in the test folder and can be run via `npm test`.
 We use Mocha for testing (along with expect, chai, and other niceties).
 
+***
 
 # <a name="contributing"></a>Contributing: issues and enhancements
 
@@ -331,6 +340,7 @@ You can make an XMI file if you need a test to pass (exception throwing, or not,
 Removing a parser is quite an easy thing to do.
 First, remove it from the editors (`editors/editors.js`). Then, from the EditorDetector (`editors/editor_detector.js`). Finally, just remove the parser file and the test.
 
+***
 
 # <a name="annexes"></a>Annexes
 
