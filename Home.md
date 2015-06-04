@@ -34,6 +34,8 @@ Here's what's covered in this page:
 
   4.2. [UML Designer](#umldesignerexample)
 
+  4.3. [GenMyModel](#genmymodelexample)
+
 5. [Testing](#testing)
 
 6. [Contributing: issues and enhancements](#contributing)
