@@ -77,7 +77,9 @@ To install JHipster-uml simply use the command:
 If you want the 'bleeding edge' version, you can clone our git repo:
 
   `git clone https://github.com/jhipster/jhipster-uml.git` for HTTPS
+
   `git clone git@github.com:jhipster/jhipster-uml.git` for SSH
+
   `git clone https://github.com/jhipster/jhipster-uml` for SVN
 
 ***
