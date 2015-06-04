@@ -159,8 +159,7 @@ Next, it's pretty straightforward: just run your app!
 
 # <a name="examples"></a>Examples
 
-Each editor, except GenMyModel, will be discussed here, so that you know how to get a good XMI file.
-The reason GenMyModel won't be treated is because of its limited free plan (which limits to 20 the number of objects a model can have), apart from that it's almost the same as UML Designer.
+Each editor will be discussed here, so that you know how to get a good XMI file.
 
 **Note 1: In every editor: bi-directionality is not allowed, partly because it can lead to wrong diagrams, and partly because JHipster perfectly manages bi-directionality.**
 
