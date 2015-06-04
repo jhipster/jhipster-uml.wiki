@@ -318,9 +318,9 @@ When you're done creating your shiny new parser, you should add it to the "list"
 
 - Require it first just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L3);
 
-- Make it available just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L6);
+- Make it available just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L7);
 
-- Add it to the list just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L10).
+- Add it to the list just like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editors.js#L11).
 
 However, a few guidelines must be respected:
 
@@ -332,6 +332,8 @@ However, a few guidelines must be respected:
 
 You also must add your editor to the EditorDetector, so that the XMI's editor can be detected.
 See [this example](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editor_detector.js#L15) to know more about it.
+
+Whether you can identify the editor (mention of it anywhere in the XMI file) or not, you have to put its "editor" name in the EditorDetector like [here](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/editor_detector.js#L38). It will propose the editor as a choice.
 
 
 #### <a name="editortesting"></a> Testing
