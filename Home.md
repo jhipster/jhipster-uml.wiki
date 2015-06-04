@@ -141,6 +141,8 @@ Once you have your JHipster application setup and your class diagram in a UML ed
 Note that you don't need to supply the database type (sql, mongodb, or cassandra), as JHipster-UML detects the type for you (from the _.yo-rc.json_ file).
 * step 3 - that's it!
 
+**Note: If you want to use the classes and methods available, the preferred entry point of JHipster-UML is the ParserFactory (so that you don't open the file, read it, find the root element, etc.).**
+
 
 ## <a name="whatsgenerated"></a>What's generated
 
