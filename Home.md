@@ -244,22 +244,24 @@ Unfortunately, UML Designer doesn't support constraints yet. A workaround is bei
 One of the nice things UML Designer provides is that you don't need to export to XMI, just go to your workspace, and you'll see that the saved project is already in the right format, so that's pretty cool.
 
 ## <a name="genmymodelexample"></a>GenMyModel 
-GenMyModel is a in-browser UML editor that can be found [here](https://dashboard.genmymodel.com/). You can use it for free but with restrictions, but we hope that this editor will enable users to fiddle around with JHipster-UML without the constraint of downloading an application. After signing up go in Projects ->  New Projects, give a it name, in Model Type choose UML, in default diagram choose Class Diagram and then click on Create project.
+GenMyModel is an in-browser UML editor that can be found [here](https://dashboard.genmymodel.com/). You can use it for free but with restrictions, we hope that this editor will enable users to fiddle around with JHipster-UML without the constraint of downloading an application.
+
+After signing up go in Projects ->  New Projects, give a it name, in Model Type choose UML, in default diagram choose Class Diagram and then click on Create project.
 Then this screen will be displayed:
 
 ![GenMyModel dashbord](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/wikiDiagram.png)
 
-On the panel on the left of the grid the is all the element possible to make a diagram. We will need only the elements 'Class', 'DataType', 'Attribute', 'Aggregation' 'Composition'. You can use either Aggregation or Composition, the parser will only see the association between two classes and its cadinality.
+On the panel on the left of the grid, is all the elements possible to make a diagram. We will need only the elements 'Class', 'DataType', 'Attribute', 'Aggregation' 'Composition'. You can use either 'Aggregation' or 'Composition', the parser will only see the association between two classes and its cardinality.
 
-Here an example how to create two entities with a one-to-many relationship between them and the declaration of the JHipster types:
+Here is an example how to create two entities with a one-to-many relationship between them and the declaration of the JHipster types through 'DataType':
 
-![GenMyModel dashbord](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/wikiRelation.png)
+![GenMyModel diagram](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/wikiRelation.png)
 
 The parser will notice a few things:
 - Two classes, 'Author' and 'Book'.
 - Two DataTypes, 'LocalDate' and 'BigDecimal'
-- Attributes, you can set the type with the default ones, or with the declared DataType.
-- Aggregation between 'Author' and 'Book' (the direction matters!).
+- Attributes, you can set the type with the default ones, or with the declared DataTypes.
+- An Aggregation between 'Author' and 'Book' (the direction matters!).
 - Two injected field 'author' in Book and 'book' in Author.
 - The cardinalities (1 and 0..*) mean that a Book can have one author and an Author can have several books, which correspond to a one-to-many relationship between Author and Book.  
 
