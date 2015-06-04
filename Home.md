@@ -296,7 +296,7 @@ The 1.0.0 release will bring a new parser system making any change (parser creat
 
 #### <a name="parserimplementation"></a>Parser implementation
 
-Adding a parser is quite easy. If your a Java dev, you're probably quite familiar with OOP principles (we hope so anyway). When developing Jhipster-UML, we thought of its architecture as we'd _normally_ do in Java.
+Adding a parser is quite easy. If your a Java dev, you're probably quite familiar with OOP principles (we hope so anyway). When developing JHipster-UML, we thought of its architecture as we'd _normally_ do in Java.
 
 You just have to "extend" our abstract parser ([AbstractParser](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L159)), or implement our interface ([Parser](https://github.com/jhipster/jhipster-uml/blob/parserchange/editors/parser.js#L9)) to add your concrete implementation of a parser.
 
