@@ -222,7 +222,7 @@ It works the same way as Eclipse.
 To create an empty project, just click on File -> New -> Modeling Project. Enter the name, and validate.
 If no file.uml is created, right-click on your project, and New -> Other -> UML Designer -> UML Model, and enter any name you want.
 
-You'll then be presented by a view [here](http://www.umldesigner.org/).like this one:
+You'll then be presented by a view like this one:
 
 ![UML Designer, dashboard](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/umldesigner_1.png)
 
