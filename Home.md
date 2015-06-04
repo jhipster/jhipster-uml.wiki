@@ -249,7 +249,7 @@ Then this screen will be displayed:
 
 On the panel on the left of the grid the is all the element possible to make a diagram. We will need only the elements 'Class', 'DataType', 'Attribute', 'Aggregation' 'Composition'. You can use either Aggregation or Composition, the parser will only see the association between two classes and its cadinality.
 
-Here an example how to create two entities with a one-to-many relationship between them and the declaration of the JHipster types '' and '':
+Here an example how to create two entities with a one-to-many relationship between them and the declaration of the JHipster types:
 
 ![GenMyModel dashbord](https://raw.githubusercontent.com/jhipster/jhipster-uml/parserchange/_wiki_images_/wikiRelation.png)
 
