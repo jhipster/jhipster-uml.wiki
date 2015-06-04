@@ -1,6 +1,5 @@
 This side-project gives you an alternative when creating entities for JHipster: the choice to use a UML editor instead of answering the usual questions.
 
-_Note: this project may not ready for production yet, and the information in this page may change during development._
 
 Here's what's covered in this page:
 
