@@ -283,9 +283,10 @@ We use Mocha for testing (along with expect, chai and expect from chai).
 
 Because our tool isn't perfect (_yet_), you may notice some irregularities. Github provides a pretty nice issue tracker so that everyone can post about an issue.
 We follow the same guidelines as JHipster, with a few additions:
-- Bugs found internally (by the JHipster-UML team) will not be posted in the issue tracker, except for bugs regarding the supported UML editors.
+- Bugs found internally (by the JHipster-UML team) may be posted in the issue tracker, except for bugs regarding the supported UML editors.
 - The same goes for enhancements.
 
+**Note: Post PRs and Issues on JHipster-UML's github page. Not the main JHipster page. **
 
 ## <a name="parsermodifications"></a>Parser modifications
 
