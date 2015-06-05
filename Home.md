@@ -274,7 +274,7 @@ Once the diagram is done, you can export it to XMI. To do it, simply click on To
 # <a name="testing"></a>Testing JHipster-UML
 
 The tests are available in the test folder and can be run via `npm test`.
-We use Mocha for testing (along with expect, chai, and other niceties).
+We use Mocha for testing (along with expect, chai and expect from chai).
 
 ***
 
@@ -330,15 +330,15 @@ However, a few guidelines must be respected:
 
 - The editor's class name must be capitalized (Modelio -> `ModelioParser`, UML Designer -> `UMLDesignerParser`).
 
-You also must add your editor to the EditorDetector, so that the XMI's editor can be detected.
-See [this example](https://github.com/jhipster/jhipster-uml/blob/master/editors/editor_detector.js#L15) to know more about it.
+You also must add your editor to the EditorDetector, so that the XMI's editor can be detected, and the XMI parsed.
+See [this example](https://github.com/jhipster/jhipster-uml/blob/master/editors/editor_detector.js#L17) to know more about it.
 
 Whether you can identify the editor (mention of it anywhere in the XMI file) or not, you have to put its "editor" name in the EditorDetector like [here](https://github.com/jhipster/jhipster-uml/blob/master/editors/editor_detector.js#L38). It will propose the editor as a choice.
 
 
 #### <a name="editortesting"></a> Testing
 
-Finally, the next thing you'll need to do before committing your super parser is testing it.
+Finally, the next thing you'll need to do before committing your super parser is test it.
 Because we believe in testing, but really like good testing (with BDD), our tests are done with Mocha and chai. If you don't know what it's all about yet, we recommend you visit the [ChaiJS](http://chaijs.com/) page, and see [one](https://github.com/jhipster/jhipster-uml/blob/master/test/modelio_parser_test.js) of our test file to get acquainted with it.
 
 You should probably wonder what form of testing you should use. The answer is pretty simple: it's up to you! Whether it's [should](http://chaijs.com/guide/styles/#should), or [expect](http://chaijs.com/guide/styles/#expect) (à la RSpec), we don't enforce any special rule here.
