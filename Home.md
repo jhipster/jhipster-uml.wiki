@@ -93,13 +93,14 @@ The class diagram should modelize the entities of your JHipster application doma
 
 
 ### <a name="entities"></a>Entities
-Each entity is represented by a class, its fields are the class' attributes. An attribute must have a JHipster supported type, otherwise it wont work. To have JHipster supported types like “BigDecimal”, “LocalDate”..., you can create a _DateType_ for it.
+Each entity is represented by a class, its fields are the class' attributes. An attribute must have a type supported by JHipster, otherwise it won't work. To have JHipster supported types like “BigDecimal”, “LocalDate”..., you can create a _PrimitiveType_ or a _DataType_ for it.
 You can look at the tables with all the types supported by JHipster and the validations you can use for each [here](#annexes).
 
 ![Book Entity](https://raw.githubusercontent.com/jhipster/jhipster-uml/master/_wiki_images_/Book_DataType.jpeg)
 
 Here is an example of a properly created class for JHipster. We have the attributes _publicationDate_ and price set with the types _BigDecimal_ and _LocalDate_ we created as _DataType._ 
 
+Note that you don't need to capitalize type names (**except for composed names like BigDecimal**, JHipster-UML capitalizes simple names).
 
 ### <a name="relationships"></a>Relationships
 The relationship between two entities is represented in the class diagram by an aggregation between two classes.
