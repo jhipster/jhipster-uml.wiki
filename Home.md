@@ -286,7 +286,7 @@ We follow the same guidelines as JHipster, with a few additions:
 - Bugs found internally (by the JHipster-UML team) may be posted in the issue tracker, except for bugs regarding the supported UML editors.
 - The same goes for enhancements.
 
-**Note: Post PRs and Issues on JHipster-UML's github page. Not the main JHipster page. **
+**Note: Post PRs and Issues on JHipster-UML's github page, [here](https://github.com/jhipster/jhipster-uml). Not the main JHipster page. **
 
 ## <a name="parsermodifications"></a>Parser modifications
 
