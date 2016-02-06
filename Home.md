@@ -1,1 +1,1 @@
-The wiki is included in JHipster's wiki right [here](http://jhipster.github.io/jhipster_uml.html)!
+The wiki is included in JHipster's wiki right [here](https://jhipster.github.io/jhipster-uml/)!
